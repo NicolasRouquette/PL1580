@@ -1,0 +1,12 @@
+name = "pl1580"
+defaultTargets = ["Pl1580"]
+
+# `ℕ` is Mathlib notation, not core. With autoImplicit on, writing `ℕ` here silently
+# auto-binds it as a fresh type variable instead of erroring — which turns
+# `instance : Pow Toy ℕ` into a useless generic instance. Off, so that mistake is an error.
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Pl1580"
